@@ -7,3 +7,4 @@ As stated clearly in the article, AI assistance was used in the manuscript prepa
 
 _Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process.
 During the preparation of this work the author(s) used Grammarly (Grammarly, Inc., San Francisco, CA), ChatGPT 4o (OpenAI, San Francisco, CA), Claude-3-5-Sonnet (Anthropic, San Francisco, CA), and Gemini 2.5 Pro (Google, Mountain View, CA) in order to edit the manuscript. Example prompt: “Please assess the structure and flow of section ‘X’ and identify improvements, inaccuracies, or missing details.” **Additionally, GitHub Copilot was used in Python script development and annotation. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article.**_
+
