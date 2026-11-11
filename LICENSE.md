@@ -26,8 +26,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 **Creative Commons License**
+
 This is an open access article distributed under the terms of the Creative Commons CC-BY license, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.
 
 You are not required to obtain permission to reuse this article.
 
-https://s100.copyright.com/AppDispatchServlet?publisherName=ELS&contentID=S3117363226000146&orderBeanReset=true&orderSource=Phoenix
+Article Rights [Link](https://s100.copyright.com/AppDispatchServlet?publisherName=ELS&contentID=S3117363226000146&orderBeanReset=true&orderSource=Phoenix)
